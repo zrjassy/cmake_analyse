@@ -1,0 +1,2 @@
+add_library(math_ops STATIC src/math_ops.c)
+target_include_directories(math_ops PUBLIC include)
