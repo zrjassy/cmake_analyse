@@ -1,2 +1,4 @@
-Build/
-Output/
+Build/*
+Output/*
+!Build/.gitkeep
+!Output/.gitkeep

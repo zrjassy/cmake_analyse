@@ -15,3 +15,4 @@ target_link_libraries(main PRIVATE math_ops)
 
 # install
 install(TARGETS main RUNTIME DESTINATION bin)
+install(TARGETS math_ops LIBRARY DESTINATION lib)
